@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refresh Cookie Roblox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🍪 Refresh Cookie Roblox</h1>
+      <p>Refresh cookie .ROBLOSECURITY kamu melalui API resmi Roblox</p>
+    </header>
+
+    <div class="card">
+      <form id="refreshForm">
+        <label for="cookieInput">Masukkan cookie .ROBLOSECURITY lama:</label>
+        <textarea id="cookieInput" placeholder="Masukkan cookie di sini..." required></textarea>
+        <button type="submit" id="submitBtn">Refresh Cookie</button>
+      </form>
+
+      <div id="result" class="result hidden">
+        <h3>Cookie Baru</h3>
+        <div class="cookie-box">
+          <span id="cookieValue"></span>
+          <button type="button" id="copyBtn">Salin</button>
+        </div>
+        <p id="statusMsg"></p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+    </div>
+
+    <footer>
+      <p>Cookie tidak disimpan server. Diproses per request lalu dibuang.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
